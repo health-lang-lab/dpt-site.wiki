@@ -1,4 +1,4 @@
-# Common Question and Answers
+# Common Question and Answers (Graduate Program)
 _Department of English and Comparative Literature (ENCL)_  
 Columbia University in the City of New York
 

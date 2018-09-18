@@ -2,13 +2,13 @@
 `Graduate Program in the Department of English and Comparative Literature (ENCL)`  
 `Columbia University`
 
-Q: Does Columbia provide application fee waivers?  
+Q: Does Columbia provide application fee waivers?    
 A: Fee waivers are available for qualified students. Visit the following URL for more information: [ https://gsas.columbia.edu/degree-programs/admissions/application-fee-waivers]( https://gsas.columbia.edu/degree-programs/admissions/application-fee-waivers)
 
 Q: I am a native speaker of X. Can I use X for my foreign language requirement?  
 A: Undergraduate degree in your mother tongue and/or TOEFL scores automatically satisfy the foreign language requirement.
 
-Q: What areas of study does the department offer?
+Q: What areas of study does the department offer?  
 A: Please consult the faculty page for details on subfields and who specializes in them. 
 
 Q: I have been out of academia for a while. Can I still apply?

@@ -5,7 +5,7 @@
 For more frequently asked questions, please visit the following page:  
 https://gsas.columbia.edu/degree-programs/admissions/frequently-asked-questions  
 
-
+  
 Q: Does Columbia provide application fee waivers?    
 A: Fee waivers are available for qualified students. Visit the following URL for more information: [ https://gsas.columbia.edu/degree-programs/admissions/application-fee-waivers]( https://gsas.columbia.edu/degree-programs/admissions/application-fee-waivers)
 

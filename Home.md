@@ -1,6 +1,6 @@
-# Common Question and Answers (Graduate Program)
-_Department of English and Comparative Literature (ENCL)_  
-Columbia University in the City of New York
+# Common Question and Answers
+Graduate Program in the _Department of English and Comparative Literature (ENCL)_  
+`Columbia University`
 
 Q: Does Columbia provide application fee waivers?  
 A: Fee waivers are available for qualified students. Visit the following URL for more information: [ https://gsas.columbia.edu/degree-programs/admissions/application-fee-waivers]( https://gsas.columbia.edu/degree-programs/admissions/application-fee-waivers)

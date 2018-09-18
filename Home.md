@@ -1,5 +1,5 @@
 # Common Question and Answers
-Graduate Program in the _Department of English and Comparative Literature (ENCL)_  
+`Graduate Program in the Department of English and Comparative Literature (ENCL)`  
 `Columbia University`
 
 Q: Does Columbia provide application fee waivers?  

@@ -40,3 +40,6 @@ A: Ph.D applicants are notified in early or mid-March, after which a visiting da
 
 Q: Can I defer my admission to the graduate program?  
 A: Deferred admission is not available. Applicants who do not accept their admission for the fall must reapply for the next academic year. 	
+
+Q: I already hold an M.A. degree. Can I skip the M.A. year of the program and apply for the M.Phil?  
+A: We do not offer advanced standing during the first year of the Ph.D program. It is not possible to skip the M.A. year. However, if admitted, you may apply to have your credits transferred from your previous degree after the M.A. year. 
